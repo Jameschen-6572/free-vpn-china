@@ -54,9 +54,9 @@
 
 ---
 
-## Kanga VPN：最值得推荐的免费VPN
+## Kanga VPN(小袋鼠VPN)：最值得推荐的免费VPN
 
-**[Kanga VPN](https://www.dehoda.com)** 是一款专为中国大陆用户打造的 VPN 工具，综合体验在同类产品中首屈一指。
+**[Kanga VPN(小袋鼠VPN)](https://www.dehoda.com)** 是一款专为中国大陆用户打造的 VPN 工具，综合体验在同类产品中首屈一指。
 
 ### 核心优势
 
